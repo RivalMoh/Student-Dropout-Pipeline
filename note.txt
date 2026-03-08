@@ -1,0 +1,5 @@
+we separate 3 target to be 2 target to be dropout and graduate because the enrolled is look like still not done with their study so for the assessment is not can make it
+problem data lakeage = model predict dropout from column sem 2 who is 0 so it automatically easy for model to predict dropout because the dropout is happen in smt 1 so for smt 2 is 0 it's 100% dropout
+the solution is just use available or the honest data use the data smt 1 if want to predict smt 2 and use completed data from smt 1 to smt 2 but it will impact to delta if we just use one smt
+the other problem is about re-training again each smt
+businees need why this student and that student is dropout when we use this xgboost what act we can do to prevent and help that?
